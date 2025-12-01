@@ -1,0 +1,48 @@
+.Headings
+{
+    border-bottom: 3px solid green;
+    margin: 2%;  
+}  
+.Lists
+{
+    color:teal;
+    font-weight: bolder;
+     font-style: italic;
+     list-style-type:decimal;
+     line-height: 2;
+    
+}
+.nav {
+  list-style: none; 
+  margin: 0;
+  padding: 0;
+  display: flex;        
+  gap: 10px;    
+        
+}
+.nav a {
+  display: block;
+  padding: 6px ;  
+  border-radius: 8px;
+  text-decoration: none;
+  color:black ;
+}
+
+.nav li:nth-child(odd) a {
+  background-color: aquamarine;
+}
+
+.nav li:nth-child(even) a {
+  background-color:cadetblue;
+}
+
+footer a:visited {
+  color: purple;
+}
+.Figcap
+{
+   text-align: center;
+   font-style:italic;
+font-weight: bold;
+   
+}
